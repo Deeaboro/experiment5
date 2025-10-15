@@ -1,0 +1,35 @@
+.form-group {
+  margin-bottom: 15px;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 8px;
+  box-sizing: border-box;
+}
+
+.error-message {
+  color: red;
+  font-size: 0.85em;
+  margin-top: 4px;
+}
+
+.success-message {
+  color: green;
+  margin-top: 15px;
+  font-size: 1em;
+}
+
+.form-group.success input,
+.form-group.success textarea {
+  border: 2px solid green;
+}
+
+.form-group.error input,
+.form-group.error textarea {
+  border: 2px solid red;
+}
+
+button {
+  padding: 10px 20px;
+}
